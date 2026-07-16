@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RAVE ANGEL</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    height:100%;
+}
+
+body{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:100vh;
+
+    overflow:hidden;
+
+    background:
+        radial-gradient(circle at top,#2b001d 0%,#12000d 35%,#000 100%);
+
+    color:#ffd4f3;
+
+    font-family:"Courier New",monospace;
+
+}
+
+/* drifting stars */
+
+body::before{
+
+    content:"✦ ♡ ✧ ✦ ♡ ✧ ✦ ♡ ✧ ✦ ♡ ✧ ✦ ♡ ✧ ✦ ♡ ✧ ✦ ♡ ✧ ✦ ♡ ✧ ✦ ♡ ✧";
+
+    position:fixed;
+
+    top:35px;
+
+    left:-100%;
+
+    width:300%;
+
+    white-space:nowrap;
+
+    font-size:22px;
+
+    color:rgba(255,90,210,.25);
+
+    animation:drift 35s linear infinite;
+
+}
+
+.window{
+
+    width:700px;
+    max-width:92vw;
+
+    padding:45px;
+
+    text-align:center;
+
+    border:1px solid #ff8ce6;
+    border-radius:15px;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255,70,190,.18),
+            rgba(20,0,15,.92)
+        );
+
+    box-shadow:
+        0 0 30px rgba(255,20,147,.45),
+        inset 0 0 35px rgba(255,255,255,.04);
+
+}
+
+.warning{
+
+    display:inline-block;
+
+    padding:6px 18px;
+
+    margin-bottom:28px;
+
+    border-radius:999px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #ff9be7,
+            #ff34c0,
+            #980060
+        );
+
+    color:white;
+
+    font-size:11px;
+
+    letter-spacing:3px;
+
+    font-weight:bold;
+
+    box-shadow:
+        0 0 15px hotpink;
+
+}
+
+h1{
+
+    font-size:64px;
+
+    font-style:italic;
+
+    color:white;
+
+    letter-spacing:-3px;
+
+    text-shadow:
+        0 0 10px white,
+        0 0 30px hotpink,
+        3px 3px #930060;
+
+}
+
+.subtitle{
+
+    margin-top:12px;
+
+    color:#ffb6eb;
+
+    letter-spacing:3px;
+
+    font-size:11px;
+
+}
+
+.line{
+
+    width:100%;
+
+    height:1px;
+
+    margin:38px 0;
+
+    background:rgba(255,120,220,.25);
+
+}
+
+.desc{
+
+    line-height:1.8;
+
+    color:#ffc8ef;
+
+    font-size:13px;
+
+}
+
+.enter{
+
+    display:inline-block;
+
+    margin-top:40px;
+
+    padding:16px 40px;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    font-size:15px;
+
+    border-radius:10px;
+
+    border:1px solid #ffd6f5;
+
+    background:
+        linear-gradient(
+            180deg,
+            #ff9ce7,
+            #ff3bc4,
+            #af0073
+        );
+
+    box-shadow:
+        0 0 18px rgba(255,20,147,.6);
+
+    transition:.2s;
+
+}
+
+.enter:hover{
+
+    transform:translateY(-2px) scale(1.03);
+
+    box-shadow:
+        0 0 35px hotpink;
+
+}
+
+.small{
+
+    margin-top:28px;
+
+    opacity:.55;
+
+    font-size:10px;
+
+    letter-spacing:2px;
+
+}
+
+@keyframes drift{
+
+from{
+transform:translateX(0);
+}
+
+to{
+transform:translateX(40%);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="window">
+
+<div class="warning">
+UNVERIFIED ARCHIVE
+</div>
+
+<h1>RAVE ANGEL</h1>
+
+<div class="subtitle">
+RECOVERED FILES // 2002–2026
+</div>
+
+<div class="line"></div>
+
+<div class="desc">
+
+This archive contains recovered photographs,
+audio recordings,
+witness statements,
+and other unidentified files relating to an individual known only as
+<strong>Angel.</strong>
+
+<br><br>
+
+Some material may be incomplete.
+
+</div>
+
+<a class="enter" href="archive.html">
+
+▶ ENTER THE ANGEL ARCHIVES
+
+</a>
+
+<div class="small">
+
+ARCHIVE VERSION 2.6.1<br>
+LAST UPDATED 07.16.2026
+
+</div>
+
+</div>
+
+</body>
+
+</html>
